@@ -8,9 +8,13 @@ export default function FormBlog({ editData, onSaveSuccess, onCloseForm }) {
     
     const [formData, setFormData] = useState({
         title: '',
+        title_kh: '',
         des: '',
+        des_kh: '',
         main_hastag: 'Article',
+        main_hastag_kh: 'អត្ថបទ',
         hastag: '',
+        hastag_kh: '',
         status: true 
     });
 
@@ -23,9 +27,13 @@ export default function FormBlog({ editData, onSaveSuccess, onCloseForm }) {
         if (editData) {
             setFormData({
                 title: editData.title || '',
+                title_kh: editData.title_kh || '',
                 des: editData.des || '',
+                des_kh: editData.des_kh || '',
                 main_hastag: editData.main_hastag || 'Article',
+                main_hastag_kh: editData.main_hastag_kh || 'អត្ថបទ',
                 hastag: editData.hastag || '',
+                hastag_kh: editData.hastag_kh || '',
                 status: editData.status === true || editData.status === 'true' || editData.status === '1' || editData.status === 1
             });
 
@@ -37,9 +45,13 @@ export default function FormBlog({ editData, onSaveSuccess, onCloseForm }) {
         } else {
             setFormData({
                 title: '',
+                title_kh: '',
                 des: '',
+                des_kh: '',
                 main_hastag: 'Article',
+                main_hastag_kh: 'អត្ថបទ',
                 hastag: '',
+                hastag_kh: '',
                 status: true 
             });
             setPreviewUrl(imgTest);
@@ -128,17 +140,29 @@ export default function FormBlog({ editData, onSaveSuccess, onCloseForm }) {
                         
                         {/* ចំណងជើង (English) */}
                         <div className="txt-title">
-                            <label htmlFor="title">ឈ្មោះអត្ថបទ <span className='sre'>*</span></label>
+                            <label htmlFor="title">Title <span className='sre'>*</span></label>
                             <div className="txt-title-box">
-                                <input type="text" id='title' name="title" value={formData.title} onChange={handleChange} placeholder="បញ្ចូលឈ្មោះអត្ថបទ" required />
+                                <input type="text" id='title' name="title" value={formData.title} onChange={handleChange} placeholder="Please enter the title" required />
+                            </div>
+                        </div>
+                        <div className="txt-title">
+                            <label htmlFor="title_kh">ចំណងជើង</label>
+                            <div className="txt-title-box">
+                                <input type="text" id='title_kh' name="title_kh" value={formData.title_kh} onChange={handleChange} placeholder="សូមបញ្ចូលចំណងជើង"/>
                             </div>
                         </div>
 
                         {/* ការពិពណ៌នា (English) */}
                         <div className="text-caption">
-                            <label htmlFor="des">ការពិពណ៌នា <span className='sre'>*</span></label>
+                            <label htmlFor="des">Description <span className='sre'>*</span></label>
                             <div className="txt-caption-box">
                                 <textarea name="des" id="des" value={formData.des} onChange={handleChange} cols={30} rows={4} placeholder="សរសេរការពិពណ៌នា" required />
+                            </div>
+                        </div>
+                        <div className="text-caption">
+                            <label htmlFor="des_kh">ការពិពណ៌នា</label>
+                            <div className="txt-caption-box">
+                                <textarea name="des_kh" id="des_kh" value={formData.des_kh} onChange={handleChange} cols={30} rows={4} placeholder="សរសេរការពិពណ៌នា" />
                             </div>
                         </div>
 
@@ -149,11 +173,24 @@ export default function FormBlog({ editData, onSaveSuccess, onCloseForm }) {
                                 <input type="text" id='main_hastag' name="main_hastag" value={formData.main_hastag} onChange={handleChange} placeholder="e.g., Article" required />
                             </div>
                         </div>
+                        <div className="txt-title">
+                            <label htmlFor="main_hastag_kh">ហេស្តេកធំ</label>
+                            <div className="txt-title-box">
+                                <input type="text" id='main_hastag_kh' name="main_hastag_kh" value={formData.main_hastag_kh} onChange={handleChange} placeholder="e.g., Article"/>
+                            </div>
+                        </div>
 
+                        {/* this is any hastage  */}
                         <div className="txt-title">
                             <label htmlFor="hastag">Hashtags<span className='sre'>*</span></label>
                             <div className="txt-title-box">
                                 <input type="text" id='hastag' name="hastag" value={formData.hastag} onChange={handleChange} placeholder="e.g., mylife article Encourage" required />
+                            </div>
+                        </div>
+                        <div className="txt-title">
+                            <label htmlFor="hastag_kh">Hashtags</label>
+                            <div className="txt-title-box">
+                                <input type="text" id='hastag_kh' name="hastag_kh" value={formData.hastag_kh} onChange={handleChange} placeholder="e.g., mylife article Encourage" />
                             </div>
                         </div>
 

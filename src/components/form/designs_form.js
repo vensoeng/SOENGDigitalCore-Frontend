@@ -9,13 +9,18 @@ export default function FormDesigns({ editData, onSaveSuccess, onCloseForm }) {
     const [formData, setFormData] = useState({
         status: true,
         title: '',
+        title_kh: '',
         des: '',
+        des_kh: '',
         pin_num: '0',
         cat_id: '1',
         main_ti: '',
+        main_title_kh: '',
         detail: '',
+        detail_kh: '',
         list_img: '',
         tags: '',
+        tags_kh: '',
     });
 
     const [imgFile, setImgFile] = useState(null);
@@ -26,13 +31,18 @@ export default function FormDesigns({ editData, onSaveSuccess, onCloseForm }) {
         if (editData) {
             setFormData({
                 title: editData.title || '',
+                title_kh: editData.title_kh || '',
                 des: editData.des || '',
+                des_kh: editData.des_kh || '',
                 pin_num: String(editData.pin_num ?? '0'),
                 cat_id: String(editData.cat_id ?? '1'),
                 main_ti: editData.main_ti || '',
+                main_title_kh: editData.main_title_kh || '',
                 detail: editData.detail || '',
+                detail_kh: editData.detail_kh || '',
                 list_img: editData.list_img || '',
                 tags: editData.tags || '',
+                tags_kh: editData.tags_kh || '',
                 status: editData.status === true || editData.status === 'true' || editData.status === '1' || editData.status === 1
             });
 
@@ -45,13 +55,18 @@ export default function FormDesigns({ editData, onSaveSuccess, onCloseForm }) {
             setFormData({
                 status: true,
                 title: '',
+                title_kh: '',
                 des: '',
+                des_kh: '',
                 pin_num: '0',
                 cat_id: '1',
                 main_ti: '',
+                main_title_kh: '',
                 detail: '',
+                detail_kh: '',
                 list_img: '',
                 tags: '',
+                tags_kh: '',
             });
             setPreviewUrl(imgTest);
         }
@@ -157,25 +172,43 @@ export default function FormDesigns({ editData, onSaveSuccess, onCloseForm }) {
 
                         {/* 2. Main Title - FIXED added name="main_ti" */}
                         <div className="txt-title">
-                            <label htmlFor="main_ti">ចំណងជើងរង <span className='sre'>*</span></label>
+                            <label htmlFor="main_ti">Main title <span className='sre'>*</span></label>
                             <div className="txt-title-box">
-                                <input type="text" id="main_ti" name="main_ti" value={formData.main_ti} onChange={handleChange} placeholder="បញ្ចូលឈ្មោះចំណងជើងរង" required />
+                                <input type="text" id="main_ti" name="main_ti" value={formData.main_ti} onChange={handleChange} placeholder="Please enter the main title" required />
+                            </div>
+                        </div>
+                        <div className="txt-title">
+                            <label htmlFor="main_title_kh">ចំណងជើងធំ</label>
+                            <div className="txt-title-box">
+                                <input type="text" id="main_title_kh" name="main_title_kh" value={formData.main_title_kh} onChange={handleChange} placeholder="បញ្ចូលឈ្មោះចំណងជើងធំ" />
                             </div>
                         </div>
 
                         {/* 3. Title - FIXED added name="title" */}
                         <div className="txt-title">
-                            <label htmlFor="title">ចំណងជើង <span className='sre'>*</span></label>
+                            <label htmlFor="title">Title <span className='sre'>*</span></label>
                             <div className="txt-title-box">
-                                <input type="text" id="title" name="title" value={formData.title} onChange={handleChange} placeholder="បញ្ចូលឈ្មោះអត្ថបទ" required />
+                                <input type="text" id="title" name="title" value={formData.title} onChange={handleChange} placeholder="Please enter the title" required />
+                            </div>
+                        </div>
+                        <div className="txt-title">
+                            <label htmlFor="title_kh">ចំណងជើង</label>
+                            <div className="txt-title-box">
+                                <input type="text" id="title_kh" name="title_kh" value={formData.title_kh} onChange={handleChange} placeholder="បញ្ចូលឈ្មោះចំណងជើង" />
                             </div>
                         </div>
 
                         {/* 4. Description - (Already has name="des") */}
                         <div className="text-caption">
-                            <label htmlFor="des">ការពិពណ៌នា <span className='sre'>*</span></label>
+                            <label htmlFor="des">Description <span className='sre'>*</span></label>
                             <div className="txt-caption-box">
-                                <textarea name="des" id="des" value={formData.des} onChange={handleChange} cols={30} rows={4} placeholder="សរសេរការពិពណ៌នា" required />
+                                <textarea name="des" id="des" value={formData.des} onChange={handleChange} cols={30} rows={4} placeholder="Please enter the description" required />
+                            </div>
+                        </div>
+                        <div className="text-caption">
+                            <label htmlFor="des_kh">ការពិពណ៌នា </label>
+                            <div className="txt-caption-box">
+                                <textarea name="des_kh" id="des_kh" value={formData.des_kh} onChange={handleChange} cols={30} rows={4} placeholder="សរសេរការពិពណ៌នា" />
                             </div>
                         </div>
 
@@ -184,6 +217,12 @@ export default function FormDesigns({ editData, onSaveSuccess, onCloseForm }) {
                             <label htmlFor="tags">Hashtags<span className='sre'>*</span></label>
                             <div className="txt-title-box">
                                 <input type="text" id='tags' name="tags" value={formData.tags} onChange={handleChange} placeholder="e.g., mylife article Encourage" required />
+                            </div>
+                        </div>
+                        <div className="txt-title">
+                            <label htmlFor="tags_kh">ហេស្តេក</label>
+                            <div className="txt-title-box">
+                                <input type="text" id='tags_kh' name="tags_kh" value={formData.tags_kh} onChange={handleChange} placeholder="បញ្ចូលហេស្តេក" />
                             </div>
                         </div>
 

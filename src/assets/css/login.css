@@ -1,9 +1,14 @@
+
+body:has(.main-login) * {
+    font-family: "Google Sans", sans-serif;
+}
 body:has(.main-login){
   min-height: 100vh;
   width: 100%;
   position: relative;
   overflow-x: hidden;
   background-color: #020617;
+  font-family: "Google Sans", sans-serif;
   background-image:
     radial-gradient(circle at 18% 15%, rgba(56,189,248,0.20), transparent 16%),
     radial-gradient(circle at 80% 10%, rgba(168,85,247,0.14), transparent 16%),

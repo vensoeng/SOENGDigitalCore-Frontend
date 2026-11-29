@@ -10,10 +10,13 @@ export default function FormProject({ editData, onSaveSuccess, onCloseForm }) {
         status: true,
         service_id: '1',
         title: '',
+        title_kh: '',
         des: '',
+        des_kh: '',
         link: '',
         ifram: '',
         tags: '',
+        tags_kh: '',
     });
 
     const [imgFile, setImgFile] = useState(null);
@@ -25,11 +28,14 @@ export default function FormProject({ editData, onSaveSuccess, onCloseForm }) {
         if (editData) {
             setFormData({
                 title: editData.title || '',
+                title_kh: editData.title_kh || '',
                 des: editData.des || '',
+                des_kh: editData.des_kh || '',
                 link: editData.link || '',
                 ifram: editData.ifram || '',
                 service_id: String(editData.service_id ?? '1'),
                 tags: editData.tags || '',
+                tags_kh: editData.tags_kh || '',
                 status: editData.status === true || editData.status === 'true' || editData.status === '1' || editData.status === 1
             });
 
@@ -47,6 +53,9 @@ export default function FormProject({ editData, onSaveSuccess, onCloseForm }) {
                 ifram: '',
                 service_id: '1',
                 tags: '',
+                title_kh: '',
+                des_kh: '',
+                tags_kh: '',
             });
             setPreviewUrl(imgTest);
         }
@@ -173,17 +182,31 @@ export default function FormProject({ editData, onSaveSuccess, onCloseForm }) {
 
                         {/* 3. Title - FIXED added name="title" */}
                         <div className="txt-title">
-                            <label htmlFor="title">ចំណងជើង <span className='sre'>*</span></label>
+                            <label htmlFor="title">Project Name <span className='sre'>*</span></label>
                             <div className="txt-title-box">
-                                <input type="text" id="title" name="title" value={formData.title} onChange={handleChange} placeholder="បញ្ចូលឈ្មោះអត្ថបទ" required />
+                                <input type="text" id="title" name="title" value={formData.title} onChange={handleChange} placeholder="Please enter project title" required />
+                            </div>
+                        </div>
+
+                        <div className="txt-title">
+                            <label htmlFor="title_kh">ចំណងជើងភាសាខ្មែរ</label>
+                            <div className="txt-title-box">
+                                <input type="text" id="title_kh" name="title_kh" value={formData.title_kh} onChange={handleChange} placeholder="បញ្ចូលឈ្មោះគម្រោងជាភាសាខ្មែរ" />
                             </div>
                         </div>
 
                         {/* 4. Description - (Already has name="des") */}
                         <div className="text-caption">
-                            <label htmlFor="des">ការពិពណ៌នា <span className='sre'>*</span></label>
+                            <label htmlFor="des">Description <span className='sre'>*</span></label>
                             <div className="txt-caption-box">
                                 <textarea name="des" id="des" value={formData.des} onChange={handleChange} cols={30} rows={4} placeholder="សរសេរការពិពណ៌នា" required />
+                            </div>
+                        </div>
+
+                        <div className="text-caption">
+                            <label htmlFor="des_kh">ការពិពណ៌នាភាសាខ្មែរ</label>
+                            <div className="txt-caption-box">
+                                <textarea name="des_kh" id="des_kh" value={formData.des_kh} onChange={handleChange} cols={30} rows={4} placeholder="សរសេរការពិពណ៌នាភាសាខ្មែរ" />
                             </div>
                         </div>
 
@@ -192,6 +215,13 @@ export default function FormProject({ editData, onSaveSuccess, onCloseForm }) {
                             <label htmlFor="tags">Hashtags<span className='sre'>*</span></label>
                             <div className="txt-title-box">
                                 <input type="text" id='tags' name="tags" value={formData.tags} onChange={handleChange} placeholder="e.g., mylife article Encourage" required />
+                            </div>
+                        </div>
+
+                        <div className="txt-title">
+                            <label htmlFor="tags_kh">ហាសស្តេក</label>
+                            <div className="txt-title-box">
+                                <input type="text" id='tags_kh' name="tags_kh" value={formData.tags_kh} onChange={handleChange} placeholder="e.g., mylife article Encourage" />
                             </div>
                         </div>
                         

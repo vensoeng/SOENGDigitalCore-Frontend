@@ -5,11 +5,10 @@ import { ArrowRight } from 'iconsax-reactjs';
 import { API_URL, STORAGE } from '../../utils/auth';
 
 export default function ProjectCard({item = {} , index = 0}) {
-    const { t } = useTranslation();
+    const { t, i18n } = useTranslation();
     const [isFullyLoaded, setIsFullyLoaded] = useState(false);
     const imageRef = useRef(null);
     const imageUrl = API_URL + STORAGE + item.img;
-
     useEffect(() => {
         let isMounted = true;
         const img = imageRef.current;
@@ -79,19 +78,27 @@ export default function ProjectCard({item = {} , index = 0}) {
                 </a>
                 <div className="data-text">
                     <a href={item.link || "#"} target="_blank" rel="noopener noreferrer" className="title">
-                        <h3>{item.title || "Default Title"}</h3>
+                        <h3>{i18n.language === 'en' ? item.title || "Default Title" : item.title_kh || "Default Title"}</h3>
                     </a>
                     <a href={item.link || "#"} target="_blank" rel="noopener noreferrer" className="sub">
                         <p>
-                            {item.des || "Default description"}
+                            {i18n.language === 'en' ? item.des || "Default description" : item.des_kh || "Default description"}
                         </p>
                     </a>
                     <div className="tags">
-                        {item.tags && item.tags.split(/\s+/).filter(Boolean).map((tag, i) => (
-                            <span className='btn' key={i}>
-                                {tag}
-                            </span>
-                        ))}
+                        {i18n.language === 'en' ? (
+                            item.tags && item.tags.split(/\s+/).filter(Boolean).map((tag, i) => (
+                                <span className='btn' key={i}>
+                                    {tag}
+                                </span>
+                            ))
+                        ) : (
+                            item.tags_kh && item.tags_kh.split(/\s+/).filter(Boolean).map((tag, i) => (
+                                <span className='btn' key={i}>
+                                    {tag}
+                                </span>
+                            ))
+                        )}
                     </div>
                 </div>
                 <div className="data-action df-s">

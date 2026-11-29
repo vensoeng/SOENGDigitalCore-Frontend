@@ -17,7 +17,7 @@ import '../assets/css/designDetail.css';
 
 export default function DesignsDetail() {
 
-    const { t } = useTranslation();
+    const { t, i18n } = useTranslation();
 
     const { id } = useParams(); 
     
@@ -125,14 +125,14 @@ export default function DesignsDetail() {
     return (
         <div className="dsd09">
             <Helmet>
-                <title>{`SOENG DigitalCore | ${designs.title || ''}`}</title>
-                <meta name="description" content={designs.des || ''} />
-                <meta property="og:title" content={`SOENG DigitalCore | ${designs.title || ''}`} />
-                <meta property="og:description" content={designs.des || ''} />
+                <title>{`SOENG DigitalCore | ${i18n.language === 'en' ? designs.title || "Default Title" : designs.title_kh || "Default Title"}`}</title>
+                <meta name="description" content={i18n.language === 'en' ? designs.des || "Default Description" : designs.des_kh || "Default Description"} />
+                <meta property="og:title" content={`SOENG DigitalCore | ${i18n.language === 'en' ? designs.title || "Default Title" : designs.title_kh || "Default Title"}`} />
+                <meta property="og:description" content={i18n.language === 'en' ? designs.des || "Default Description" : designs.des_kh || "Default Description"} />
             </Helmet>
 
             <div className="dsd-box">
-                <NavBar text={designs?.title} shareLink={shareURL} linkBack={'/designs'}/>
+                <NavBar text={i18n.language === 'en' ? designs.title || "Default Title" : designs.title_kh || "Default Title"} shareLink={shareURL} linkBack={'/designs'}/>
                 
                 <div className="dsd-con">
                     <div className="dsdc-box df-c d07">
@@ -141,7 +141,7 @@ export default function DesignsDetail() {
                             <div className="rbox">
                                 <div className="rh">
                                     <div className="rh-box">
-                                        <h2>{designs.main_ti || designs.title}</h2>
+                                        <h2>{i18n.language === 'en' ? designs.main_ti || "Default Title" : designs.main_title_kh || "Default Title"}</h2>
                                         <p>{designs.created_at}</p>
                                     </div>
                                 </div>
@@ -194,8 +194,8 @@ export default function DesignsDetail() {
 
                                 <div className="rdetail">
                                     <div className="rdetail-box">
-                                        <h2>{designs.title || designs.main_ti}</h2>
-                                        <p>{designs.des}</p>
+                                        <h2>{i18n.language === 'en' ? designs.title || "Default Title" : designs.title_kh || "Default Title"}</h2>
+                                        <p>{i18n.language === 'en' ? designs.des || "Default Description" : designs.des_kh || "Default Description"}</p>
                                     </div>
                                 </div>
 
@@ -211,7 +211,7 @@ export default function DesignsDetail() {
 
                                 <div className="rtxt">
                                     <div className="rtxt-box">
-                                        <p>{designs.detail || t('designsPage.noData')}</p>
+                                        <p>{i18n.language === 'en' ? designs.detail || "Default Description" : designs.detail_kh || "មិនបានសរសេរការពិពណ៌នោះទេ"}</p>
                                     </div>
                                 </div>
                             </div>

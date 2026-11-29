@@ -188,7 +188,7 @@ export default function FormBlog({ editData, onSaveSuccess, onCloseForm }) {
                             </div>
                         </div>
                         <div className="txt-title">
-                            <label htmlFor="hastag_kh">Hashtags</label>
+                            <label htmlFor="hastag_kh">ហេស្តេក</label>
                             <div className="txt-title-box">
                                 <input type="text" id='hastag_kh' name="hastag_kh" value={formData.hastag_kh} onChange={handleChange} placeholder="e.g., mylife article Encourage" />
                             </div>

@@ -17,7 +17,7 @@ const fetchDesignsSugFromServer = async () => {
 
 
 function DesignCard({ item }) {
-    const { t } = useTranslation();
+    const { t, i18n } = useTranslation();
     const [isFullyLoaded, setIsFullyLoaded] = useState(false);
     const imageUrl = item.img ? `${API_URL}${STORAGE}${item.img}` : imgTest;
 
@@ -77,8 +77,8 @@ function DesignCard({ item }) {
                 </div>
 
                 <blockquote>
-                    <h2>{item.main_ti}</h2>
-                    <p>{item.title}</p>
+                    <h2>{i18n.language === 'en' ? item.main_ti || "Default Title" : item.main_title_kh || "Default Title"}</h2>
+                    <p>{i18n.language === 'en' ? item.title || "Default Description" : item.title_kh || "Default Description"}</p>
                 </blockquote>
 
                 <div className="action">

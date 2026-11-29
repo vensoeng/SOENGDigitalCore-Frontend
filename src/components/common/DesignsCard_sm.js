@@ -15,7 +15,7 @@ import {
 
 ///main import item
 export default function DesignsCard({ designs = {}, index = 0, newStory = false }) {
-    const { t } = useTranslation();
+    const { t, i18n } = useTranslation();
     const [isFullyLoaded, setIsFullyLoaded] = useState(false);
     const imageRef = useRef(null);
 
@@ -94,8 +94,8 @@ export default function DesignsCard({ designs = {}, index = 0, newStory = false 
                 <div className="d01ir">
                     <div className="d01ir-box">
                         <div className="d01txt">
-                            <h2>{designs.title}</h2>
-                            <p>{designs.main_ti || designs.title || "គ្មានចំណងជើង"}</p>
+                            <h2>{i18n.language === 'en' ? designs.title || "Default Title" : designs.title_kh || "មិនបានបញ្ចូលចំណងជើង"}</h2>
+                            <p>{i18n.language === 'en' ? designs.main_ti || "Default Description" : designs.main_title_kh || "Default Description"}</p>
                         </div>
                         <div className="d01-dt">
                             <div className="datec df-s">
@@ -103,7 +103,7 @@ export default function DesignsCard({ designs = {}, index = 0, newStory = false 
                                 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10Z" stroke="#FF8A65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M8 3h1a28.424 28.424 0 0 0 0 18H8M15 3a28.424 28.424 0 0 1 0 18" stroke="#FF8A65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M3 16v-1a28.424 28.424 0 0 0 18 0v1M3 9a28.424 28.424 0 0 1 18 0" stroke="#FF8A65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                             </div>
                             <blockquote>
-                                <p>{designs.des}</p>
+                                <p>{i18n.language === 'en' ? designs.des || "Default Description" : designs.des_kh || "Default Description"}</p>
                             </blockquote>
                             <div className="action df-l">
                                 <a href={'/designs/detail/' + designs.id} className="btn btn-style btn-more">
@@ -121,11 +121,17 @@ export default function DesignsCard({ designs = {}, index = 0, newStory = false 
                             <div className="has">
 
                                 <div className="hs-box df-l">
-                                    {designs.tags && typeof designs.tags === 'string' && 
+                                    { i18n.language === 'en' ? (
+                                        designs.tags && typeof designs.tags === 'string' && 
                                         designs.tags.split(/\s+/).filter(Boolean).map((tag, i) => (
                                             <div className="i btn">{tag}</div>
                                         ))
-                                    }
+                                    ) : (
+                                        designs.tags_kh && typeof designs.tags_kh === 'string' && 
+                                        designs.tags_kh.split(/\s+/).filter(Boolean).map((tag, i) => (
+                                            <div className="i btn">{tag}</div>
+                                        ))
+                                    )}
                                 </div>
                             </div>
                         </div>

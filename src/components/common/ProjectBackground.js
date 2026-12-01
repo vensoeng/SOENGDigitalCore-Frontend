@@ -5,20 +5,22 @@ import { useTranslation } from 'react-i18next';
 const ProjectBackground = () => {
   const list1 = [
     "Student Management System",
-    "Static Website Project",
     "E-Library Management System",
     "Pagoda Management System",
     "E-Portfolio Website",
+    "Likaworknote",
     "NGConvertor",
     "NGAlert",
-    "zuAcar",
-    "zuAhouse",
-    "LuAcar",
   ];
 
   const list2 = [
+    "Student Management System",
+    "E-Library Management System",
     "Pagoda Management System",
-    "E-commerce Website",
+    "E-Portfolio Website",
+    "Likaworknote",
+    "NGConvertor",
+    "NGAlert",
   ];
 
   // Helper component to prevent repeating markup

@@ -30,7 +30,7 @@ export default function Questions(){
         {
             id: 5,
             question: t('faq.q5'),
-            answer: t('faq.a6')
+            answer: t('faq.a5')
         },
         {
             id: 6,

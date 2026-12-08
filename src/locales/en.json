@@ -18,7 +18,7 @@
     "homePage": {
         "hero": {
             "title": "Make Your Business Easier to Manage with Digital Solutions",
-            "desc": "We help businesses build Websites, Mobile Apps, Management Systems, and digital solutions tailored to their real business needs.",
+            "desc": "We support enterprises in the development of websites, management systems, and digital solutions specifically tailored to their operational requirements.",
             "services": "Explore Services",
             "contact": "Contact Us",
             "work": "Work With Us"
@@ -57,40 +57,40 @@
     "faq": {
         "title": "Frequently Asked Questions",
         "q1": "What services does SOENG DigitalCore provide?",
-        "a1": "SOENG DigitalCore provides digital development and design services for businesses, including Websites, Web Systems, Mobile Apps, Automation & Integration, UI/UX Design, and Graphic Design. We can support you from planning and design through development, delivery, and post-launch support.",
+        "a1": "SOENG DigitalCore offers digital development and design services for businesses, encompassing Websites, Web Systems, Automation & Integration, UI/UX Design, and Graphic Design. The company provides comprehensive support spanning planning, design, development, delivery, and post-launch maintenance.",
         
-        "q2": "I don't know what system I need. Can I discuss my needs first?",
-        "a2": "Absolutely. You can start by telling us about the problems your business is facing. You don't need to know exactly what system you need. We can help analyze your needs and recommend a suitable solution.",
+        "q2": "I am uncertain regarding the specific system required. May I first discuss my requirements?",
+        "a2": "Indeed. You may begin by describing the challenges your business is currently encountering. It is not necessary to identify the exact system required at this stage. We are able to assist in analyzing your needs and recommending an appropriate solution.",
         
         "q3": "How is the service price determined?",
-        "a3": "Pricing depends on the project scope, number of features, design requirements, integrations, and specific business needs. Services with a clear starting price will show the price on their service page, while custom projects will be discussed before development.",
+        "a3": "Pricing is contingent upon the project scope, the quantity of features, design specifications, integrations, and particular business requirements. Services with a defined starting price will display the cost on their respective service pages, whereas custom projects will be subject to consultation prior to the commencement of development.",
         
         "q4": "How long does it take to complete a project?",
-        "a4": "The timeline depends on the size and complexity of the project. We will define the scope and timeline with you before starting.",
+        "a4": "The timeline is contingent upon the scale and complexity of the project. We will establish the scope and schedule in consultation with you prior to commencing work.",
         
         "q5": "Do you provide support after delivering a Website or System?",
-        "a5": "Each service has different warranty or support terms, which are shown on the Service Detail page. Changes or additional features outside the warranty may require an additional fee.",
+        "a5": "Please note that each service is subject to distinct warranty and support terms, which are detailed on the Service Detail page. Modifications or the addition of features beyond the scope of the warranty may incur additional charges.",
         
         "q6": "What do I need to prepare before starting a project?",
-        "a6": "Generally, you can prepare your project goals, business information, logo or brand assets, desired features, and examples you like. If you're not sure yet, we can start with a discussion about your needs.",
+        "a6": "Generally, it is advisable to prepare your project objectives, business details, logo or brand assets, desired features, and relevant examples. Should you remain uncertain, we may initiate a discussion regarding your specific requirements.",
         
         "q7": "How many revisions can I request?",
-        "a7": "During the UI/UX Design stage, you can request revisions until you are satisfied. After approving the design and moving into development, additional changes will depend on the agreed project scope.",
+        "a7": "During the UI/UX design phase, you may request revisions until full satisfaction is achieved. Subsequent modifications, following design approval and the transition to development, will be contingent upon the agreed-upon project scope.",
         
         "q8": "How can I contact SOENG DigitalCore to start a project?",
-        "a8": "You can contact us through the communication channels available on our Website. Tell us what you want to build or what problem your business is facing, and we'll discuss your needs and the next steps."
+        "a8": "Please contact us via the communication channels available on our website. Kindly describe the project you wish to undertake or the specific business challenges you are encountering, so that we may discuss your requirements and outline the subsequent steps."
     },
 
     "founder": {
         "title": "Founder",
-        "desc": "SOENG DigitalCore was founded with a vision to create quality digital solutions that deliver real value to businesses. We believe in collaboration, continuous learning, and using technology to solve real business problems.",
+        "desc": "SOENG DigitalCore was established with the objective of developing high-quality digital solutions that provide tangible value to enterprises. The organization is committed to fostering collaboration, pursuing continuous learning, and leveraging technology to address substantive business challenges.",
         "about": "About Us"
     },
 
     "footer": {
         "purpose": {
         "title": "Our Purpose",
-        "desc": "SOENG DigitalCore was established in 2024 to help businesses build Websites, Mobile Apps, Management Systems, and digital solutions tailored to their real business needs."
+        "desc": "SOENG DigitalCore was established in 2024 to assist businesses in developing Websites, Management Systems, and digital solutions tailored to their specific operational requirements."
         },
         "menu": "Other Menu",
         "services": "Services",
@@ -161,8 +161,8 @@
 
     "aboutPage": {
         "hero": {
-            "title": "Websites & Apps Built for Your Business",
-            "desc": "SOENG DigitalCore is a digital studio focused on Web & App development for small and medium-sized businesses. We create modern, user-friendly, secure, and scalable digital solutions based on real business needs.",
+            "title": "Websites & digital solutions Built for Your Business",
+            "desc": "SOENG DigitalCore is a digital studio specializing in web development and digital solutions for small and medium-sized enterprises. The organization develops modern, user-friendly, secure, and scalable digital solutions tailored to specific business requirements.",
             "business": "Our Business"
         },
 
@@ -171,7 +171,7 @@
 
         "fit": {
             "title": "Solutions Built Around Your Business",
-            "desc": "Before we design or develop, we first understand your business needs and challenges so the solution fits your actual workflow."
+            "desc": "Prior to the design or development phase, we conduct a comprehensive analysis of your business needs and challenges to ensure the proposed solution aligns precisely with your operational workflows."
         },
 
         "future": {
@@ -181,47 +181,47 @@
 
         "communication": {
             "title": "Clear Communication",
-            "desc": "We listen to your ideas and requirements, keep you updated, and work with you throughout every stage of the project."
+            "desc": "We attentively consider your ideas and requirements, provide regular updates, and collaborate with you throughout every stage of the project."
         },
 
         "usable": {
-            "title": "Focused on Usability",
-            "desc": "We consider the user experience from the design stage to make your Website or system clear, intuitive, and free from unnecessary complexity."
+            "title": "Committed to Usability",
+            "desc": "We prioritize the user experience from the initial design phase to ensure that your website or system is clear, intuitive, and devoid of unnecessary complexity."
         },
 
         "support": {
-            "title": "Support After Launch",
-            "desc": "Our work does not simply end when the project is delivered. We provide warranty, issue resolution, and guidance according to the service terms."
+            "title": "Post-Launch Support",
+            "desc": "Our engagement does not conclude upon project delivery. We provide warranty services, issue resolution, and ongoing guidance in accordance with the established service terms."
         }
         },
 
         "cta": {
-        "title": "Have a Project in Mind?",
-        "desc": "Talk with us to find the right approach for your business.",
-        "button": "Contact Us"
+            "title": "Have a Project in Mind?",
+            "desc": "Talk with us to find the right approach for your business.",
+            "button": "Contact Us"
         },
 
         "story": {
-        "title": "About SOENG DigitalCore",
-        "intro": "Starting from a simple idea to create digital solutions that deliver real value to businesses.",
-        "year": "Established in 2024.",
-        "p1": "As technology becomes an essential part of doing business, we believe businesses of all sizes should have access to quality digital solutions.",
-        "p2": "SOENG DigitalCore was created to help businesses build quality, modern, and scalable Web & App solutions based on their actual needs.",
-        "p3": "We believe a Website or system should be more than visually attractive. It should help businesses work more efficiently and remain easy to use over the long term.",
-        "p4": "We pay attention to every stage of the process, from project discussion and planning to UI/UX Design, development, testing, and post-launch support.",
-        "p5": "For us, success is not measured only by the number of completed projects, but by the value we create for businesses and the trust our clients place in us."
+            "title": "About SOENG DigitalCore",
+            "intro": "The company was founded on the fundamental concept of developing digital solutions that provide tangible value to businesses.",
+            "year": "Established in 2024.",
+            "p1": "As technology becomes an integral component of business operations, it is our conviction that enterprises of all scales should have access to high-quality digital solutions.",
+            "p2": "SOENG DigitalCore was established to assist enterprises in developing high-quality, modern, and scalable web and application solutions tailored to their specific requirements.",
+            "p3": "We maintain that a website or system should transcend mere visual appeal. It must facilitate enhanced business efficiency and ensure sustained usability over the long term.",
+            "p4": "We maintain rigorous oversight at every stage of the process, encompassing project consultation and planning, UI/UX design, development, testing, and post-launch support.",
+            "p5": "For our organization, success is defined not solely by the quantity of completed projects, but rather by the value generated for our clients and the confidence they place in our services."
         },
 
         "vision": {
         "title": "Vision",
         "headline": "To become a trusted digital partner for businesses seeking long-term growth",
-        "desc": "We aim to become a trusted partner for businesses when they need Web & App development and digital services."
+        "desc": "The objective is to establish a position as a reliable partner for enterprises requiring web and application development, as well as comprehensive digital services."
         },
 
         "mission": {
         "title": "Mission",
         "headline": "Create quality digital solutions that deliver real value to businesses",
-        "desc": "We help businesses build Web & App solutions and digital systems based on real needs, with a focus on usability, stability, and support after launch."
+        "desc": "The organization facilitates the development of web and application solutions and digital systems tailored to specific operational requirements, with an emphasis on usability, stability, and post-launch support."
         },
 
         "stats": {
